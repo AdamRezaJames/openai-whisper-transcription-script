@@ -1,0 +1,305 @@
+{
+  "text": " We might live like never before There's nothing to give Well how can we ask for more My big love In some sacred place They look on your face It's delicate So why'd you fill my sorrow With the words you borrowed from me Why'd you fill my sorrow With the words you borrowed From me Only in a place that you know Why'd you say hallelujah Never",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 15.0,
+      "text": " We might live like never before",
+      "tokens": [
+        50364,
+        492,
+        1062,
+        1621,
+        411,
+        1128,
+        949,
+        51114
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5969662946813247,
+      "compression_ratio": 0.9166666666666666,
+      "no_speech_prob": 0.5474261045455933
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 15.0,
+      "end": 20.0,
+      "text": " There's nothing to give",
+      "tokens": [
+        51114,
+        821,
+        311,
+        1825,
+        281,
+        976,
+        51364
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5969662946813247,
+      "compression_ratio": 0.9166666666666666,
+      "no_speech_prob": 0.5474261045455933
+    },
+    {
+      "id": 2,
+      "seek": 2000,
+      "start": 20.0,
+      "end": 30.0,
+      "text": " Well how can we ask for more",
+      "tokens": [
+        50364,
+        1042,
+        577,
+        393,
+        321,
+        1029,
+        337,
+        544,
+        50864
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.19983641854647932,
+      "compression_ratio": 1.0769230769230769,
+      "no_speech_prob": 0.08722249418497086
+    },
+    {
+      "id": 3,
+      "seek": 2000,
+      "start": 30.0,
+      "end": 36.0,
+      "text": " My big love",
+      "tokens": [
+        50864,
+        1222,
+        955,
+        959,
+        51164
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.19983641854647932,
+      "compression_ratio": 1.0769230769230769,
+      "no_speech_prob": 0.08722249418497086
+    },
+    {
+      "id": 4,
+      "seek": 2000,
+      "start": 36.0,
+      "end": 42.0,
+      "text": " In some sacred place",
+      "tokens": [
+        51164,
+        682,
+        512,
+        15757,
+        1081,
+        51464
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.19983641854647932,
+      "compression_ratio": 1.0769230769230769,
+      "no_speech_prob": 0.08722249418497086
+    },
+    {
+      "id": 5,
+      "seek": 2000,
+      "start": 42.0,
+      "end": 46.0,
+      "text": " They look on your face",
+      "tokens": [
+        51464,
+        814,
+        574,
+        322,
+        428,
+        1851,
+        51664
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.19983641854647932,
+      "compression_ratio": 1.0769230769230769,
+      "no_speech_prob": 0.08722249418497086
+    },
+    {
+      "id": 6,
+      "seek": 4600,
+      "start": 46.0,
+      "end": 51.0,
+      "text": " It's delicate",
+      "tokens": [
+        50364,
+        467,
+        311,
+        21417,
+        50614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.25222881317138673,
+      "compression_ratio": 1.0405405405405406,
+      "no_speech_prob": 0.08378267288208008
+    },
+    {
+      "id": 7,
+      "seek": 4600,
+      "start": 51.0,
+      "end": 58.0,
+      "text": " So why'd you fill my sorrow",
+      "tokens": [
+        50614,
+        407,
+        983,
+        1116,
+        291,
+        2836,
+        452,
+        23027,
+        50964
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.25222881317138673,
+      "compression_ratio": 1.0405405405405406,
+      "no_speech_prob": 0.08378267288208008
+    },
+    {
+      "id": 8,
+      "seek": 4600,
+      "start": 58.0,
+      "end": 70.0,
+      "text": " With the words you borrowed from me",
+      "tokens": [
+        50964,
+        2022,
+        264,
+        2283,
+        291,
+        26805,
+        490,
+        385,
+        51564
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.25222881317138673,
+      "compression_ratio": 1.0405405405405406,
+      "no_speech_prob": 0.08378267288208008
+    },
+    {
+      "id": 9,
+      "seek": 7000,
+      "start": 70.0,
+      "end": 76.0,
+      "text": " Why'd you fill my sorrow",
+      "tokens": [
+        50364,
+        1545,
+        1116,
+        291,
+        2836,
+        452,
+        23027,
+        50664
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.23844380378723146,
+      "compression_ratio": 1.125,
+      "no_speech_prob": 0.16960138082504272
+    },
+    {
+      "id": 10,
+      "seek": 7000,
+      "start": 76.0,
+      "end": 82.0,
+      "text": " With the words you borrowed",
+      "tokens": [
+        50664,
+        2022,
+        264,
+        2283,
+        291,
+        26805,
+        50964
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.23844380378723146,
+      "compression_ratio": 1.125,
+      "no_speech_prob": 0.16960138082504272
+    },
+    {
+      "id": 11,
+      "seek": 7000,
+      "start": 82.0,
+      "end": 84.0,
+      "text": " From me",
+      "tokens": [
+        50964,
+        3358,
+        385,
+        51064
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.23844380378723146,
+      "compression_ratio": 1.125,
+      "no_speech_prob": 0.16960138082504272
+    },
+    {
+      "id": 12,
+      "seek": 7000,
+      "start": 84.0,
+      "end": 95.0,
+      "text": " Only in a place that you know",
+      "tokens": [
+        51064,
+        5686,
+        294,
+        257,
+        1081,
+        300,
+        291,
+        458,
+        51614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.23844380378723146,
+      "compression_ratio": 1.125,
+      "no_speech_prob": 0.16960138082504272
+    },
+    {
+      "id": 13,
+      "seek": 9500,
+      "start": 95.0,
+      "end": 101.0,
+      "text": " Why'd you say hallelujah",
+      "tokens": [
+        50364,
+        1545,
+        1116,
+        291,
+        584,
+        6500,
+        26138,
+        50664
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2517926096916199,
+      "compression_ratio": 0.7894736842105263,
+      "no_speech_prob": 0.4290786683559418
+    },
+    {
+      "id": 14,
+      "seek": 9500,
+      "start": 101.0,
+      "end": 103.0,
+      "text": " Never",
+      "tokens": [
+        50664,
+        7344,
+        50764
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2517926096916199,
+      "compression_ratio": 0.7894736842105263,
+      "no_speech_prob": 0.4290786683559418
+    }
+  ],
+  "language": "en"
+}
