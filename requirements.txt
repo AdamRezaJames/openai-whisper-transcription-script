@@ -1,0 +1,5 @@
+openai-whisper
+torch
+boto3
+pg8000
+python-dotenv
